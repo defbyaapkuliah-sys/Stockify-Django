@@ -1,0 +1,17 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+db.sqlite3
+db.sqlite3-journal
+.env
+.env.*
+!.env.example
+media/
+staticfiles/
+.vscode/
+.idea/
+*.zip
+*.log

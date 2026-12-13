@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="table-box"><form method="post" enctype="multipart/form-data" class="edit-form">{% csrf_token %}{{ form.as_p }}<button>Simpan</button> <a href="{% url 'dashboard' %}">Batal</a></form></section>{% endblock %}
